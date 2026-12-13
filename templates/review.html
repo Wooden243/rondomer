@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}振り返り{% endblock %}
+{% block content %}
+<a class="back" href="{{ url_for('library',list_id=run.playlist_id) }}">← {{ playlist.name if playlist else '単語帳' }}へ</a>
+<section class="panel"><h1>振り返り</h1>
+<div class="stats"><span>正答率 <b>{{ ((100 * correct / (correct + wrong))|round|int) ~ '%' if correct + wrong else '—' }}</b></span>
+<span>正解 {{ correct }} 語</span><span>誤答 {{ wrong }} 語</span><span>未採点 {{ items|length - correct - wrong }} 語</span></div>
+<table><thead><tr><th>単語</th><th>結果</th></tr></thead><tbody>
+{% for item in items %}<tr><td>{% if item.card_id %}<a class="wordlink" href="{{ url_for('card',card_id=item.card_id) }}">{{ item.word }}</a>{% else %}{{ item.word }}{% endif %}</td>
+<td>{{ {'correct':'正解','wrong':'誤答'}.get(item.result,'未採点') }}</td></tr>{% endfor %}</tbody></table>
+<form class="round-history" method="post" action="{{ url_for('study',list_id=run.playlist_id) }}"><button>{{ '次の周へ' if run.finished else '学習を再開' }} →</button></form></section>
+{% endblock %}

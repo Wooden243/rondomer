@@ -1,0 +1,450 @@
+{
+  "TOEIC対策": [
+    {
+      "word": "client",
+      "meaning": "顧客",
+      "forms": [
+        "client",
+        "clients"
+      ],
+      "example": {
+        "source_id": -1,
+        "sentence": "The client requested a revised estimate.",
+        "translation": "顧客は見積もりの修正を依頼した。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "conference",
+      "meaning": "会議；学会",
+      "forms": [
+        "conference",
+        "conferences"
+      ],
+      "example": {
+        "source_id": -2,
+        "sentence": "The conference opens with a short presentation.",
+        "translation": "会議は短い発表で始まる。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "reservation",
+      "meaning": "予約",
+      "forms": [
+        "reservation",
+        "reservations"
+      ],
+      "example": {
+        "source_id": -3,
+        "sentence": "Please confirm your reservation by Friday.",
+        "translation": "金曜日までに予約を確認してください。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "supervisor",
+      "meaning": "上司；監督者",
+      "forms": [
+        "supervisor",
+        "supervisors"
+      ],
+      "example": {
+        "source_id": -4,
+        "sentence": "Ask your supervisor before changing shifts.",
+        "translation": "勤務時間帯を変える前に上司に相談してください。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "candidate",
+      "meaning": "候補者",
+      "forms": [
+        "candidate",
+        "candidates"
+      ],
+      "example": {
+        "source_id": -5,
+        "sentence": "Each candidate will meet the director.",
+        "translation": "各候補者は部長と面談する。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "refund",
+      "meaning": "返金",
+      "forms": [
+        "refund",
+        "refunds"
+      ],
+      "example": {
+        "source_id": -6,
+        "sentence": "You can request a refund within ten days.",
+        "translation": "10日以内であれば返金を申請できます。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "workshop",
+      "meaning": "研修会；実習会",
+      "forms": [
+        "workshop",
+        "workshops"
+      ],
+      "example": {
+        "source_id": -7,
+        "sentence": "The workshop covers basic accounting.",
+        "translation": "研修会では会計の基礎を扱う。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "deadline",
+      "meaning": "締め切り",
+      "forms": [
+        "deadline",
+        "deadlines"
+      ],
+      "example": {
+        "source_id": -8,
+        "sentence": "We have extended the deadline for applications.",
+        "translation": "応募の締め切りを延長しました。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "invoice",
+      "meaning": "請求書",
+      "forms": [
+        "invoice",
+        "invoices"
+      ],
+      "example": {
+        "source_id": -9,
+        "sentence": "The invoice lists each item separately.",
+        "translation": "請求書には各品目が個別に記載されている。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "brochure",
+      "meaning": "パンフレット",
+      "forms": [
+        "brochure",
+        "brochures"
+      ],
+      "example": {
+        "source_id": -10,
+        "sentence": "The brochure includes a map of the venue.",
+        "translation": "パンフレットには会場の地図が載っている。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "applicant",
+      "meaning": "応募者",
+      "forms": [
+        "applicant",
+        "applicants"
+      ],
+      "example": {
+        "source_id": -11,
+        "sentence": "Each applicant must submit two references.",
+        "translation": "応募者はそれぞれ推薦者を二人届け出る必要がある。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "receipt",
+      "meaning": "領収書；レシート",
+      "forms": [
+        "receipt",
+        "receipts"
+      ],
+      "example": {
+        "source_id": -12,
+        "sentence": "Keep the receipt for your expense report.",
+        "translation": "経費報告のために領収書を保管してください。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "fare",
+      "meaning": "運賃",
+      "forms": [
+        "fare",
+        "fares"
+      ],
+      "example": {
+        "source_id": -13,
+        "sentence": "The fare includes one piece of luggage.",
+        "translation": "運賃には手荷物1個分の料金が含まれます。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "airport",
+      "meaning": "空港",
+      "forms": [
+        "airport",
+        "airports"
+      ],
+      "example": {
+        "source_id": -14,
+        "sentence": "A shuttle connects the airport to the hotel.",
+        "translation": "空港とホテルの間をシャトルバスが結んでいる。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "vacation",
+      "meaning": "休暇",
+      "forms": [
+        "vacation",
+        "vacations"
+      ],
+      "example": {
+        "source_id": -15,
+        "sentence": "Please send vacation requests to the office.",
+        "translation": "休暇の申請は事務室にお送りください。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    }
+  ],
+  "IELTS対策": [
+    {
+      "word": "research",
+      "meaning": "研究；調査",
+      "forms": [
+        "research"
+      ],
+      "example": {
+        "source_id": -16,
+        "sentence": "Research on urban heat requires local measurements.",
+        "translation": "都市の暑さを研究するには現地での測定が必要だ。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "evidence",
+      "meaning": "証拠；根拠",
+      "forms": [
+        "evidence"
+      ],
+      "example": {
+        "source_id": -17,
+        "sentence": "The shells provide evidence of an ancient lake.",
+        "translation": "貝殻はかつてそこに湖があった証拠になる。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "environment",
+      "meaning": "環境",
+      "forms": [
+        "environment",
+        "environments"
+      ],
+      "example": {
+        "source_id": -18,
+        "sentence": "The seedlings grew slowly in a dry environment.",
+        "translation": "苗は乾燥した環境でゆっくり育った。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "process",
+      "meaning": "過程；工程",
+      "forms": [
+        "process",
+        "processes"
+      ],
+      "example": {
+        "source_id": -19,
+        "sentence": "Cooling is the final stage of the process.",
+        "translation": "冷却がその工程の最終段階である。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "technology",
+      "meaning": "科学技術",
+      "forms": [
+        "technology",
+        "technologies"
+      ],
+      "example": {
+        "source_id": -20,
+        "sentence": "New technology allows divers to map the seabed.",
+        "translation": "新技術によりダイバーは海底の地図を作成できる。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "approach",
+      "meaning": "取り組み方；手法",
+      "forms": [
+        "approach",
+        "approaches"
+      ],
+      "example": {
+        "source_id": -21,
+        "sentence": "This approach reduces the need for repeated measurements.",
+        "translation": "この手法を使うと測定を繰り返す必要が減る。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "species",
+      "meaning": "生物の種",
+      "forms": [
+        "species"
+      ],
+      "example": {
+        "source_id": -22,
+        "sentence": "Several species share the same nesting grounds.",
+        "translation": "複数の種が同じ営巣地を利用する。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "energy",
+      "meaning": "エネルギー",
+      "forms": [
+        "energy"
+      ],
+      "example": {
+        "source_id": -23,
+        "sentence": "The device stores energy from sunlight.",
+        "translation": "その装置は太陽光から得たエネルギーを蓄える。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "individual",
+      "meaning": "個体；個々の",
+      "forms": [
+        "individual",
+        "individuals"
+      ],
+      "example": {
+        "source_id": -24,
+        "sentence": "Each individual was marked with a small tag.",
+        "translation": "それぞれの個体には小さな標識が付けられた。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "a range of",
+      "meaning": "さまざまな～",
+      "forms": [
+        "a range of"
+      ],
+      "example": {
+        "source_id": -25,
+        "sentence": "The survey covered a range of coastal habitats.",
+        "translation": "調査は沿岸のさまざまな生息環境を対象とした。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "major",
+      "meaning": "主要な；重大な",
+      "forms": [
+        "major"
+      ],
+      "example": {
+        "source_id": -26,
+        "sentence": "Soil erosion is a major concern in the region.",
+        "translation": "この地域では土壌侵食が大きな懸念となっている。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "similar to",
+      "meaning": "～に似た",
+      "forms": [
+        "similar to"
+      ],
+      "example": {
+        "source_id": -27,
+        "sentence": "The mineral has a structure similar to that of ice.",
+        "translation": "その鉱物の構造は氷の構造に似ている。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "play a role in",
+      "meaning": "～で役割を果たす",
+      "forms": [
+        "play a role in",
+        "plays a role in",
+        "played a role in"
+      ],
+      "example": {
+        "source_id": -28,
+        "sentence": "Ocean currents play a role in regulating coastal temperatures.",
+        "translation": "海流は沿岸の気温を調節する役割を果たす。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "researcher",
+      "meaning": "研究者",
+      "forms": [
+        "researcher",
+        "researchers"
+      ],
+      "example": {
+        "source_id": -29,
+        "sentence": "A researcher recorded changes in the birds' calls.",
+        "translation": "研究者が鳥の鳴き声の変化を記録した。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    },
+    {
+      "word": "area",
+      "meaning": "地域；面積；分野",
+      "forms": [
+        "area",
+        "areas"
+      ],
+      "example": {
+        "source_id": -30,
+        "sentence": "The shaded area represents the former wetland.",
+        "translation": "網掛けの区域はかつての湿地を示している。",
+        "owner": "Rondomer",
+        "license": "オリジナル例文"
+      }
+    }
+  ]
+}

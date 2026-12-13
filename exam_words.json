@@ -1,0 +1,733 @@
+{
+  "共通テ対策": [
+    {
+      "word": "survey",
+      "meaning": "調査；調査する",
+      "forms": [
+        "survey",
+        "surveys",
+        "surveyed"
+      ],
+      "examples": [
+        {
+          "sentence": "The survey asked residents how they travel to work.",
+          "source_id": -1000,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "prepare",
+      "meaning": "準備する",
+      "forms": [
+        "prepare",
+        "prepares",
+        "prepared",
+        "preparing"
+      ],
+      "examples": [
+        {
+          "sentence": "We need time to prepare the exhibition.",
+          "source_id": -1001,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "share",
+      "meaning": "分け合う；共有する",
+      "forms": [
+        "share",
+        "shares",
+        "shared",
+        "sharing"
+      ],
+      "examples": [
+        {
+          "sentence": "Please share your notes with the other volunteers.",
+          "source_id": -1002,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "visitor",
+      "meaning": "来訪者",
+      "forms": [
+        "visitor",
+        "visitors"
+      ],
+      "examples": [
+        {
+          "sentence": "Each visitor receives a map at the entrance.",
+          "source_id": -1003,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "suggest",
+      "meaning": "提案する；示唆する",
+      "forms": [
+        "suggest",
+        "suggests",
+        "suggested",
+        "suggesting"
+      ],
+      "examples": [
+        {
+          "sentence": "The results suggest that the new timetable works better.",
+          "source_id": -1004,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "temperature",
+      "meaning": "温度；気温",
+      "forms": [
+        "temperature",
+        "temperatures"
+      ],
+      "examples": [
+        {
+          "sentence": "Record the temperature before opening the window.",
+          "source_id": -1005,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "allow",
+      "meaning": "許可する；可能にする",
+      "forms": [
+        "allow",
+        "allows",
+        "allowed",
+        "allowing"
+      ],
+      "examples": [
+        {
+          "sentence": "The rules allow students to bring a guest.",
+          "source_id": -1006,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "according to",
+      "meaning": "～によれば",
+      "forms": [
+        "according to"
+      ],
+      "examples": [
+        {
+          "sentence": "According to the timetable, the last bus leaves at eight.",
+          "source_id": -1007,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "instead of",
+      "meaning": "～の代わりに",
+      "forms": [
+        "instead of"
+      ],
+      "examples": [
+        {
+          "sentence": "We took the stairs instead of waiting for the lift.",
+          "source_id": -1008,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "the number of",
+      "meaning": "～の数",
+      "forms": [
+        "the number of"
+      ],
+      "examples": [
+        {
+          "sentence": "The number of available seats changes every hour.",
+          "source_id": -1009,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "focus on",
+      "meaning": "～に焦点を当てる",
+      "forms": [
+        "focus on",
+        "focuses on",
+        "focused on",
+        "focusing on"
+      ],
+      "examples": [
+        {
+          "sentence": "The final two questions focus on the price of admission.",
+          "source_id": -1010,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "take part in",
+      "meaning": "～に参加する",
+      "forms": [
+        "take part in",
+        "takes part in",
+        "took part in",
+        "taking part in"
+      ],
+      "examples": [
+        {
+          "sentence": "All first-year students can take part in the workshop.",
+          "source_id": -1011,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "as well as",
+      "meaning": "～に加えて",
+      "forms": [
+        "as well as"
+      ],
+      "examples": [
+        {
+          "sentence": "The ticket covers lunch as well as admission.",
+          "source_id": -1012,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "such as",
+      "meaning": "例えば～のような",
+      "forms": [
+        "such as"
+      ],
+      "examples": [
+        {
+          "sentence": "Soft materials such as wool absorb sound.",
+          "source_id": -1013,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "out of",
+      "meaning": "～のうち；～を切らして",
+      "forms": [
+        "out of"
+      ],
+      "examples": [
+        {
+          "sentence": "Three out of every ten visitors arrived by train.",
+          "source_id": -1014,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    }
+  ],
+  "一橋対策": [
+    {
+      "word": "decade",
+      "meaning": "10年間",
+      "forms": [
+        "decade",
+        "decades"
+      ],
+      "examples": [
+        {
+          "sentence": "The same households were interviewed again a decade later.",
+          "source_id": -1015,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "in particular",
+      "meaning": "とりわけ",
+      "forms": [
+        "in particular"
+      ],
+      "examples": [
+        {
+          "sentence": "One detail in particular changed our interpretation.",
+          "source_id": -1016,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "determine",
+      "meaning": "決定する；突き止める",
+      "forms": [
+        "determine",
+        "determines",
+        "determined",
+        "determining"
+      ],
+      "examples": [
+        {
+          "sentence": "Small differences in timing can determine the outcome.",
+          "source_id": -1017,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "deal with",
+      "meaning": "～に対処する；扱う",
+      "forms": [
+        "deal with",
+        "deals with",
+        "dealt with",
+        "dealing with"
+      ],
+      "examples": [
+        {
+          "sentence": "Cities must deal with rising demand for housing.",
+          "source_id": -1018,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "attribute",
+      "meaning": "～に帰する；特性",
+      "forms": [
+        "attribute",
+        "attributes",
+        "attributed",
+        "attributing"
+      ],
+      "examples": [
+        {
+          "sentence": "Some historians attribute the change to cheaper transport.",
+          "source_id": -1019,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "decline",
+      "meaning": "減少；減少する；断る",
+      "forms": [
+        "decline",
+        "declines",
+        "declined",
+        "declining"
+      ],
+      "examples": [
+        {
+          "sentence": "The decline in newspaper sales began before the recession.",
+          "source_id": -1020,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "to some extent",
+      "meaning": "ある程度まで",
+      "forms": [
+        "to some extent"
+      ],
+      "examples": [
+        {
+          "sentence": "Local customs explain the difference to some extent.",
+          "source_id": -1021,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "unconscious",
+      "meaning": "無意識の；意識を失った",
+      "forms": [
+        "unconscious"
+      ],
+      "examples": [
+        {
+          "sentence": "An unconscious preference can shape a hiring decision.",
+          "source_id": -1022,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "participant",
+      "meaning": "参加者",
+      "forms": [
+        "participant",
+        "participants"
+      ],
+      "examples": [
+        {
+          "sentence": "Each participant compared two unfamiliar faces.",
+          "source_id": -1023,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "aspect",
+      "meaning": "側面",
+      "forms": [
+        "aspect",
+        "aspects"
+      ],
+      "examples": [
+        {
+          "sentence": "Cost is only one aspect of the debate.",
+          "source_id": -1024,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "widespread",
+      "meaning": "広く行き渡った",
+      "forms": [
+        "widespread"
+      ],
+      "examples": [
+        {
+          "sentence": "The reform met with widespread public support.",
+          "source_id": -1025,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "interaction",
+      "meaning": "相互作用；交流",
+      "forms": [
+        "interaction",
+        "interactions"
+      ],
+      "examples": [
+        {
+          "sentence": "The interaction between income and education is complex.",
+          "source_id": -1026,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "generate",
+      "meaning": "生み出す",
+      "forms": [
+        "generate",
+        "generates",
+        "generated",
+        "generating"
+      ],
+      "examples": [
+        {
+          "sentence": "Even a small change can generate considerable debate.",
+          "source_id": -1027,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "assess",
+      "meaning": "評価する",
+      "forms": [
+        "assess",
+        "assesses",
+        "assessed",
+        "assessing"
+      ],
+      "examples": [
+        {
+          "sentence": "It is difficult to assess the long-term effects.",
+          "source_id": -1028,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "ultimately",
+      "meaning": "最終的に；突き詰めれば",
+      "forms": [
+        "ultimately"
+      ],
+      "examples": [
+        {
+          "sentence": "The experiment ultimately raised more questions than it answered.",
+          "source_id": -1029,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    }
+  ],
+  "慶應対策": [
+    {
+      "word": "likely to",
+      "meaning": "～しそうで",
+      "forms": [
+        "likely to"
+      ],
+      "examples": [
+        {
+          "sentence": "Small firms are more likely to rely on local suppliers.",
+          "source_id": -1030,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "philosophy",
+      "meaning": "哲学；理念",
+      "forms": [
+        "philosophy",
+        "philosophies"
+      ],
+      "examples": [
+        {
+          "sentence": "The essay examines the philosophy behind universal education.",
+          "source_id": -1031,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "in the context of",
+      "meaning": "～という文脈で",
+      "forms": [
+        "in the context of"
+      ],
+      "examples": [
+        {
+          "sentence": "The decision makes sense in the context of the earlier reforms.",
+          "source_id": -1032,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "global",
+      "meaning": "世界規模の",
+      "forms": [
+        "global"
+      ],
+      "examples": [
+        {
+          "sentence": "A global agreement requires trust between governments.",
+          "source_id": -1033,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "labor",
+      "meaning": "労働；労働力",
+      "forms": [
+        "labor",
+        "labour"
+      ],
+      "examples": [
+        {
+          "sentence": "The proposal would reduce the cost of labor.",
+          "source_id": -1034,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "dialogue",
+      "meaning": "対話",
+      "forms": [
+        "dialogue",
+        "dialogues"
+      ],
+      "examples": [
+        {
+          "sentence": "The two groups resumed their dialogue after the election.",
+          "source_id": -1035,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "agenda",
+      "meaning": "議題；行動計画",
+      "forms": [
+        "agenda",
+        "agendas"
+      ],
+      "examples": [
+        {
+          "sentence": "Housing reform is now on the national agenda.",
+          "source_id": -1036,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "foundational",
+      "meaning": "基礎をなす",
+      "forms": [
+        "foundational"
+      ],
+      "examples": [
+        {
+          "sentence": "Access to reliable evidence is a foundational principle of the inquiry.",
+          "source_id": -1037,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "initial",
+      "meaning": "初期の；最初の",
+      "forms": [
+        "initial"
+      ],
+      "examples": [
+        {
+          "sentence": "The initial estimate overlooked the cost of training.",
+          "source_id": -1038,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "gender",
+      "meaning": "社会的・文化的な性",
+      "forms": [
+        "gender"
+      ],
+      "examples": [
+        {
+          "sentence": "The survey examined the relationship between gender and income.",
+          "source_id": -1039,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "urban",
+      "meaning": "都市の",
+      "forms": [
+        "urban"
+      ],
+      "examples": [
+        {
+          "sentence": "Urban growth has changed the demand for public transport.",
+          "source_id": -1040,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "wage",
+      "meaning": "賃金",
+      "forms": [
+        "wage",
+        "wages"
+      ],
+      "examples": [
+        {
+          "sentence": "The new contract guarantees a minimum hourly wage.",
+          "source_id": -1041,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "alteration",
+      "meaning": "変更；改変",
+      "forms": [
+        "alteration",
+        "alterations"
+      ],
+      "examples": [
+        {
+          "sentence": "A minor alteration to the wording changed the meaning.",
+          "source_id": -1042,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "vague",
+      "meaning": "曖昧な",
+      "forms": [
+        "vague"
+      ],
+      "examples": [
+        {
+          "sentence": "The report offered only a vague explanation for the delay.",
+          "source_id": -1043,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    },
+    {
+      "word": "for the sake of",
+      "meaning": "～のために",
+      "forms": [
+        "for the sake of"
+      ],
+      "examples": [
+        {
+          "sentence": "The author simplified the figures for the sake of clarity.",
+          "source_id": -1044,
+          "owner": "Rondomer",
+          "license": "オリジナル例文"
+        }
+      ]
+    }
+  ]
+}

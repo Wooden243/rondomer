@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% from 'word_fields.html' import fields %}
+{% block title %}単語を復習する{% endblock %}
+{% block content %}
+<article class="studycard vocab compact-reader"><a class="back vocab-nav" aria-keyshortcuts="Escape" href="{{ url_for('library',list_id=list_id) }}">{{ playlist.name if playlist else '全ての単語' }}へ <kbd>Esc</kbd></a>
+<div class="sectionhead"><div class="review-title"><h1 lang="en">{{ word.word }}</h1>
+{% if word.forms %}<small class="review-forms" lang="en" title="保存した出題語形">{{ word.forms.splitlines()|join(', ') }}</small>{% endif %}</div><span>{{ index }} / {{ total }} 語</span></div>
+<section class="wordnotes"><dl><dt>登録した意味</dt><dd>{{ word.meaning or '未入力' }}</dd><dt>備考</dt><dd>{{ word.memo or '未入力' }}</dd></dl>
+<details class="note-editor"{% if error %} open{% endif %}><summary class="vocab-nav">編集する</summary>
+<form method="post" action="{{ url_for('vocabulary', list_id=list_id, word_id=word.id) }}">
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+{{ fields('review', dict(request.form, word=word.word) if error else word) }}
+<button>保存する</button></form></details></section>
+<section class="wordnotes"><div class="sectionhead"><h2>ブックマークした例文</h2></div>
+{% for e in saved %}<div class="saved-example"><p lang="en">{{ e.sentence }}</p>{% if e.translation %}<p>{{ e.translation }}</p>{% endif %}<a class="smalllink" href="{{ url_for('bookmarks',example=e.id,list_id=list_id) }}">例文を見る</a></div>
+{% else %}<p class="hint">この単語には、まだ保存した例文がありません。</p>{% endfor %}</section>
+<nav class="actions">{% if index>1 %}<a class="vocab-nav" rel="prev" aria-keyshortcuts="ArrowLeft" href="{{ url_for('vocabulary',list_id=list_id,page=index-1) }}"><kbd>←</kbd> 前の単語へ</a>{% endif %}
+{% if index<total %}<a class="vocab-nav" rel="next" aria-keyshortcuts="ArrowRight" href="{{ url_for('vocabulary',list_id=list_id,page=index+1) }}">次の単語へ <kbd>→</kbd></a>{% else %}<a class="vocab-nav" aria-keyshortcuts="Escape" href="{{ url_for('library',list_id=list_id) }}">単語帳に戻る <kbd>Esc</kbd></a>{% endif %}</nav></article>
+<script src="{{ url_for('static',filename='vocabulary.js') }}" defer></script>
+{% endblock %}

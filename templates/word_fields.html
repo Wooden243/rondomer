@@ -1,0 +1,16 @@
+{% macro fields(prefix, item, new=False) %}
+{% if new %}<label for="{{ prefix }}-word">英単語・連語</label><input id="{{ prefix }}-word" name="word" value="{{ item.word|default('') }}" placeholder="例：value、in light of" maxlength="100" autocapitalize="none" spellcheck="false" required>{% endif %}
+<label for="{{ prefix }}-meaning">意味（任意）</label>
+<textarea id="{{ prefix }}-meaning" name="meaning" rows="2" maxlength="1000" placeholder="例：本、予約する">{{ item.meaning|default('') }}</textarea>
+<label for="{{ prefix }}-memo">備考（任意）</label>
+<textarea id="{{ prefix }}-memo" name="memo" rows="2" maxlength="4000" placeholder="使い方や覚えておきたいこと">{{ item.memo|default('') }}</textarea>
+<div class="form-picker" data-endpoint="{{ url_for('lookup_forms') }}" data-word="{{ item.word|default('') }}">
+<label for="{{ prefix }}-forms">出題する語形</label>
+<textarea id="{{ prefix }}-forms" name="forms" rows="2" placeholder="例：eat, ate, eaten">{{ item.forms|default('') or item.word|default('') }}</textarea>
+<small>出題したい形をすべて、カンマまたは改行で区切って入力します。空欄なら登録したつづりだけを使います。</small><br>
+<button type="button" class="review-btn lookup">語形を一括登録</button>
+<span class="lookup-status" role="status"></span><div class="form-choices"></div>
+{% if not g.demo %}<small>語形辞書：<a href="https://freedictionaryapi.com/">FreeDictionaryAPI.com</a> · <a class="dict-source" href="https://en.wiktionary.org/">Wiktionary</a>（<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>）</small>{% endif %}
+</div>
+<script defer src="{{ url_for('static', filename='word_forms.js') }}"></script>
+{% endmacro %}

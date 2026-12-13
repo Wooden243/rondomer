@@ -1,0 +1,332 @@
+[
+  {
+    "level": "A1",
+    "word": "book",
+    "meaning": "本",
+    "example": {
+      "sentence": "Do you have a favourite book?",
+      "source_id": 8946704,
+      "owner": "sundown",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A1",
+    "word": "family",
+    "meaning": "家族",
+    "example": {
+      "sentence": "He worked hard to provide for his family.",
+      "source_id": 288099,
+      "owner": "CK",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A1",
+    "word": "water",
+    "meaning": "水",
+    "example": {
+      "sentence": "Dogs who have been dunked are afraid of water.",
+      "source_id": 13709924,
+      "owner": "rul",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A1",
+    "word": "happy",
+    "meaning": "うれしい",
+    "example": {
+      "sentence": "Tom was happy. Not for long, though.",
+      "source_id": 9627370,
+      "owner": "issadouba",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A1",
+    "word": "read",
+    "meaning": "読む",
+    "example": {
+      "sentence": "He read the letter several times.",
+      "source_id": 11367290,
+      "owner": "ddnktr",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A2",
+    "word": "bright",
+    "meaning": "明るい",
+    "example": {
+      "sentence": "Bright sunlight streamed in through the windows.",
+      "source_id": 8129898,
+      "owner": "Hybrid",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A2",
+    "word": "match",
+    "meaning": "試合；合う、一致する",
+    "example": {
+      "sentence": "Sami said the lipstick didn't match Layla's face.",
+      "source_id": 7156280,
+      "owner": "OsoHombre",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A2",
+    "word": "journey",
+    "meaning": "旅",
+    "example": {
+      "sentence": "This journey is about finding my authentic self.",
+      "source_id": 13266564,
+      "owner": "Nuel",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A2",
+    "word": "borrow",
+    "meaning": "借りる",
+    "example": {
+      "sentence": "Ziri asked Rima if he could borrow her ladle.",
+      "source_id": 10236816,
+      "owner": "Amastan",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "A2",
+    "word": "invite",
+    "meaning": "招く",
+    "example": {
+      "sentence": "Why don't you invite Tom to stay?",
+      "source_id": 7737227,
+      "owner": "CK",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B1",
+    "word": "charge",
+    "meaning": "料金を請求する；充電する",
+    "example": {
+      "sentence": "Where can I charge my car around here?",
+      "source_id": 8380611,
+      "owner": "Luiaard",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B1",
+    "word": "achieve",
+    "meaning": "達成する",
+    "example": {
+      "sentence": "With skill and perseverance you can achieve any goal.",
+      "source_id": 4269618,
+      "owner": "Adelpa",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B1",
+    "word": "compare",
+    "meaning": "比較する",
+    "example": {
+      "sentence": "Please don't compare me to Tom.",
+      "source_id": 11587564,
+      "owner": "shekitten",
+      "license": "CC0 1.0"
+    }
+  },
+  {
+    "level": "B1",
+    "word": "improve",
+    "meaning": "改善する",
+    "example": {
+      "sentence": "She took full advantage of her stay in London to improve her English.",
+      "source_id": 312449,
+      "owner": "CK",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B1",
+    "word": "suggest",
+    "meaning": "提案する",
+    "example": {
+      "sentence": "What do you suggest I do?",
+      "source_id": 3128006,
+      "owner": "CK",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B2",
+    "word": "assess",
+    "meaning": "評価する",
+    "example": {
+      "sentence": "Mennad needs to assess the situation.",
+      "source_id": 8052279,
+      "owner": "OsoHombre",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B2",
+    "word": "consequence",
+    "meaning": "結果・影響",
+    "example": {
+      "sentence": "There was a dramatic reduction in output in China last month as a direct consequence of the spread of the coronavirus.",
+      "source_id": 8594508,
+      "owner": "Hybrid",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B2",
+    "word": "efficient",
+    "meaning": "効率的な",
+    "example": {
+      "sentence": "The new secretary doesn't strike me as efficient.",
+      "source_id": 242353,
+      "owner": "CM",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B2",
+    "word": "justify",
+    "meaning": "正当化する",
+    "example": {
+      "sentence": "I wouldn't like to justify my decision.",
+      "source_id": 8817699,
+      "owner": "maaster",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "B2",
+    "word": "maintain",
+    "meaning": "維持する",
+    "example": {
+      "sentence": "How do you maintain and improve your language skills?",
+      "source_id": 11891634,
+      "owner": "Amastan",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C1",
+    "word": "ambiguous",
+    "meaning": "複数の解釈ができる",
+    "example": {
+      "sentence": "Ambiguous phrases often beget funny interpretations.",
+      "source_id": 2910816,
+      "owner": "astyng",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C1",
+    "word": "constraint",
+    "meaning": "制約",
+    "example": {
+      "sentence": "There was a feeling of constraint in the room; no one dared to tell the king how foolish his decision was.",
+      "source_id": 2011,
+      "owner": "RoyalBee",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C1",
+    "word": "underlying",
+    "meaning": "根底にある",
+    "example": {
+      "sentence": "What's the impetus underlying all of your actions?",
+      "source_id": 11546156,
+      "owner": "Nuel",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C1",
+    "word": "inevitable",
+    "meaning": "避けられない",
+    "example": {
+      "sentence": "We're only delaying the inevitable.",
+      "source_id": 13973492,
+      "owner": "Waldelfe",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C1",
+    "word": "compelling",
+    "meaning": "説得力のある",
+    "example": {
+      "sentence": "No compelling evidence exists to support these claims.",
+      "source_id": 11583449,
+      "owner": "sundown",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C2",
+    "word": "meticulous",
+    "meaning": "細部まで注意を払う",
+    "example": {
+      "sentence": "Tom is so meticulous in his choice of food.",
+      "source_id": 10229482,
+      "owner": "AlanF_US",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C2",
+    "word": "plausibility",
+    "meaning": "もっともらしさ",
+    "example": {
+      "sentence": "Plausibility changes with different circumstances.",
+      "source_id": 3214405,
+      "owner": "",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C2",
+    "word": "scrutiny",
+    "meaning": "綿密な検討",
+    "example": {
+      "sentence": "Corporate political donations are coming under heavy scrutiny.",
+      "source_id": 20736,
+      "owner": "fishda",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C2",
+    "word": "elusive",
+    "meaning": "捉えにくい",
+    "example": {
+      "sentence": "The answer to this question has proved elusive.",
+      "source_id": 12056633,
+      "owner": "sundown",
+      "license": "CC BY 2.0 FR"
+    }
+  },
+  {
+    "level": "C2",
+    "word": "obsolete",
+    "meaning": "時代遅れの",
+    "example": {
+      "sentence": "Many rules and regulations are obsolete in Algeria.",
+      "source_id": 8196059,
+      "owner": "Amastan",
+      "license": "CC BY 2.0 FR"
+    }
+  }
+]

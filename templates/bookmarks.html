@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}ブックマークした例文{% endblock %}
+{% block content %}
+<article class="studycard bookmark-reader compact-reader">
+<a class="back vocab-nav" aria-keyshortcuts="Escape" href="{{ url_for('bookmarks',list_id=list_id,_anchor='example-' ~ item.id) }}">一覧へ <kbd>Esc</kbd></a>
+<div class="sectionhead"><h1>ブックマークした例文</h1>{% if item %}<span>{{ index }} / {{ total }} 件</span>{% endif %}</div>
+{% if item %}
+<dl class="bookmark-entry"><dt>例文</dt><dd lang="en">{{ item.sentence }}</dd>
+{% if item.translation %}<dt>和訳</dt><dd>{{ item.translation }}</dd>{% endif %}
+<dt>保存先の単語</dt><dd><a class="wordlink" href="{{ url_for('vocabulary',word_id=item.word_id) }}">{{ item.word }}</a></dd></dl>
+<nav class="actions">{% if index>1 %}<a class="vocab-nav" aria-keyshortcuts="ArrowLeft" href="{{ url_for('bookmarks',page=index-1,list_id=list_id) }}"><kbd>←</kbd> 前の例文へ</a>{% endif %}
+{% if index<total %}<a class="vocab-nav" rel="next" aria-keyshortcuts="ArrowRight" href="{{ url_for('bookmarks',page=index+1,list_id=list_id) }}">次の例文へ <kbd>→</kbd></a>{% endif %}</nav>
+{% else %}<p class="hint">ブックマークした例文はまだありません。</p>{% endif %}</article>
+<script defer src="{{ url_for('static',filename='vocabulary.js') }}"></script>{% endblock %}

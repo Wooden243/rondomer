@@ -1,0 +1,72 @@
+{
+  "charge": [
+    {
+      "sentence": "Where can I charge my car around here?",
+      "source_id": 8380611,
+      "owner": "Luiaard",
+      "license": "CC BY 2.0 FR"
+    },
+    {
+      "sentence": "Is Spotify free of charge?",
+      "source_id": 13548578,
+      "owner": "rul",
+      "license": "CC BY 2.0 FR"
+    }
+  ],
+  "bright": [
+    {
+      "sentence": "Bright sunlight streamed in through the windows.",
+      "source_id": 8129898,
+      "owner": "Hybrid",
+      "license": "CC BY 2.0 FR"
+    },
+    {
+      "sentence": "The future doesn't look bright.",
+      "source_id": 9031399,
+      "owner": "CK",
+      "license": "CC BY 2.0 FR"
+    }
+  ],
+  "match": [
+    {
+      "sentence": "Sami said the lipstick didn't match Layla's face.",
+      "source_id": 7156280,
+      "owner": "OsoHombre",
+      "license": "CC BY 2.0 FR"
+    },
+    {
+      "sentence": "I am sure of winning the tennis match.",
+      "source_id": 253375,
+      "owner": "CM",
+      "license": "CC BY 2.0 FR"
+    }
+  ],
+  "book": [
+    {
+      "sentence": "Do you have a favourite book?",
+      "source_id": 8946704,
+      "owner": "sundown",
+      "license": "CC BY 2.0 FR"
+    },
+    {
+      "sentence": "She's given me her book.",
+      "source_id": 10778480,
+      "owner": "sundown",
+      "license": "CC BY 2.0 FR"
+    }
+  ],
+  "light": [
+    {
+      "sentence": "The green light means we can go.",
+      "source_id": 13394103,
+      "owner": "menaud",
+      "license": "CC BY 2.0 FR"
+    },
+    {
+      "sentence": "There was no light whatsoever.",
+      "source_id": 11821992,
+      "owner": "Amastan",
+      "license": "CC BY 2.0 FR"
+    }
+  ]
+}

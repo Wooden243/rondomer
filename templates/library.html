@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% macro icon(kind) -%}
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{% if kind == 'pen' %}<path d="m4 16-1 5 5-1L20 8l-4-4zM14 6l4 4"/>{% else %}<path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/>{% endif %}</svg>
+{%- endmacro %}
+{% block content %}
+<nav class="listbar" aria-label="単語リスト">
+<a class="list-tab" href="{{ url_for('library') }}" {% if not playlist %}aria-current="page"{% endif %}>全ての単語</a>
+<div class="list-control">{% if selected %}<a class="list-tab" href="{{ url_for('library',list_id=selected.id) }}" {% if playlist %}aria-current="page"{% endif %}>{{ selected.name }}</a>{% endif %}
+<details class="list-menu"><summary aria-label="リスト一覧を開閉" title="リスト一覧">▾</summary>
+<div class="list-pop"><details><summary>＋ リストを追加</summary>
+<form method="post" action="{{ url_for('create_playlist') }}"><label for="list-name">リスト名</label><input id="list-name" name="name" maxlength="60" required><button>作成する</button></form></details>
+{% for p in playlists %}<div class="list-row">
+<a href="{{ url_for('library',list_id=p.id) }}">{{ p.name }} <small>{{ p.size }}語</small></a>
+<button type="button" class="icon rename-trigger" aria-label="{{ p.name }}の名前を変更" aria-controls="rename-{{ p.id }}">{{ icon('pen') }}</button>
+<form method="post" action="{{ url_for('delete_playlist',list_id=p.id) }}" data-confirm="「{{ p.name }}」を削除しますか？ 登録単語は「全ての単語」に残ります。"><button class="icon trash" aria-label="{{ p.name }}を削除">{{ icon('trash') }}</button></form>
+<form class="inline-rename" id="rename-{{ p.id }}" hidden method="post" action="{{ url_for('rename_playlist',list_id=p.id) }}"><input name="name" aria-label="新しいリスト名" maxlength="60" value="{{ p.name }}" required><button>保存</button></form>
+</div>{% endfor %}</div></details></div>
+</nav>
+<section class="overview">
+<div class="hero-main"><div class="title-line"><h1>{{ playlist.name if playlist else "自分の単語帳" }}</h1>{% if playlist %}<details class="title-rename"><summary>名前を変更</summary>
+<form method="post" action="{{ url_for('rename_playlist',list_id=playlist.id) }}"><label for="rename">新しいリスト名</label>
+<input name="name" id="rename" value="{{ playlist.name }}" maxlength="60" required><button>名前を保存</button></form></details>{% endif %}</div>
+<div class="hero-actions"><form action="{{ url_for('study',list_id=playlist.id if playlist else none) }}" method="post"><button class="gold" {% if not words %}disabled{% endif %}>学習を始める</button></form>
+<form method="get" action="{{ url_for('vocabulary',list_id=playlist.id if playlist else none) }}"><button class="review-btn green" {% if not words %}disabled{% endif %}>単語を復習する</button></form>
+<form action="{{ url_for('add_word') }}" method="get">{% if playlist %}<input type="hidden" name="list_id" value="{{ playlist.id }}">{% endif %}<button class="review-btn">＋ 単語を追加</button></form></div>
+<p class="source-note">{% if g.demo %}例文・和訳は端末内のデモ教材を使用します。{% else %}出題ごとにTatoebaで例文を検索します。<br>翻訳：{{ 'DeepL API' if deepl_enabled else 'MyMemory API' }}{% endif %}</p></div>
+<div class="bookart" aria-hidden="true"><i></i><b></b></div>
+</section>
+
+<section class="panel saved-search" id="saved-search" data-url="{{ url_for('saved_search',list_id=playlist.id if playlist else none) }}">
+<label for="search-query">単語・連語・例文を検索</label>
+<input type="search" id="search-query" maxlength="200" autocomplete="off" placeholder="英語・日本語で検索">
+<small role="status"></small><div class="search-results"></div>
+</section>
+<script defer src="{{ url_for('static',filename='saved_search.js') }}"></script>
+{% set editing = request.args.get("edit") == "1" %}
+<section class="panel word-list" id="words">
+<div class="word-list-heading"><h2>登録した単語</h2><a class="smalllink" href="{{ url_for('bookmarks',list_id=playlist.id if playlist else none) }}">ブックマークした例文を見る</a><span>未出題 {{ unseen }} 語</span><small>全 {{ words|length }} 語</small>{% if words or editing %}<button id="edit-toggle" aria-expanded="false">リスト内を編集</button>{% endif %}</div>
+{% if words or editing %}<form method="post" id="word-editor" action="{{ url_for('edit_collection',list_id=playlist.id if playlist else none) }}" data-scope="{{ 'list' if playlist else 'all' }}">
+<div class="edit-tools" hidden><span>カードをドラッグして移動。カードにフォーカスすると矢印キーでも移動できます。</span>
+<div class="edit-actions"><button type="button" id="delete-selected" disabled>まとめて削除</button><button type="button" id="save-order">完了</button></div></div>
+<ul class="word-grid">
+{% for w in words %}<li data-id="{{ w.id }}"><div class="card-controls" hidden><input type="checkbox" aria-label="{{ w.word }}を選択"></div><a class="wordlink" lang="en" aria-label="{{ w.word }} を復習" href="{{ url_for('vocabulary',word_id=w.id,list_id=playlist.id if playlist else none) }}">{{ w.word }}</a>
+<p class="gloss">{{ w.meaning or '意味を入力' }}</p>
+<div class="word-figures"><small>出題 {{ w.shown }} · 正解 {{ w.correct }} · 誤答 {{ w.wrong }}</small>
+<button type="button" class="icon trash remove-word" aria-label="{{ w.word }}を{{ 'リストから外す' if playlist else '削除' }}">{{ icon('trash') }}</button></div></li>
+{% endfor %}</ul>{% if not words %}<p class="hint">このリストにはまだ単語がありません。</p>{% endif %}</form>{% else %}<p class="hint">まだ単語がありません。「単語を追加」から登録してください。</p>{% endif %}
+</section><script defer src="{{ url_for('static',filename='library.js') }}"></script>{% endblock %}

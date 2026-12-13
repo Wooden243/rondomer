@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% from 'word_fields.html' import fields %}
+{% block title %}例文学習{% endblock %}
+{% block content %}
+{% if card.practice %}<a class="back" href="{{ url_for('bookmarks') }}">← ブックマークした例文へ</a>{% else %}<a class="back" href="{{ url_for('library',list_id=card.playlist_id) }}">← {{ playlist.name if playlist else "単語帳" }}へ</a>{% endif %}
+<article class="studycard"><div class="sectionhead"><h1>{{ "ブックマーク復習" if card.practice else "例文学習" }}</h1>{% if progress %}<span>採点済み {{ progress.graded }} / {{ progress.total }} 語</span>{% endif %}</div>
+<p class="prompt">太字の表現は、この文ではどんな意味？</p>
+<p class="sentence" lang="en">{{ parts[0] }}<strong>{{ parts[1] }}</strong>{{ parts[2] }}</p>
+<div class="sentence-tools"><form method="post" action="{{ url_for('save_bookmark',card_id=card.card_id) }}">
+<input type="hidden" name="side" value="{{ 'answer' if answer else 'question' }}">
+<button class="textbtn" name="save" value="{{ 0 if card.bookmarked else 1 }}">{{ '★ ブックマークを外す' if card.bookmarked else '☆ 例文をブックマーク' }}</button></form>
+<button id="open-add" type="button" class="review-btn" aria-haspopup="dialog" data-url="{{ url_for('add_word',card_id=card.card_id,mode='new') }}">単語を新規追加</button>
+</div>
+<span id="add-status" role="status"></span>
+<dialog id="add-dialog" aria-labelledby="add-heading" data-card="{{ url_for('card',card_id=card.card_id) }}">
+<div class="sectionhead"><h2 id="add-heading">単語を新規追加</h2><form method="dialog"><button class="review-btn">閉じる</button></form></div>
+<iframe title="単語の追加フォーム"></iframe>
+</dialog>
+<script defer src="{{ url_for('static', filename='card_add.js') }}"></script>
+{% if answer %}<section class="translation"><h2>参考訳</h2><p>{{ card.translation }}</p><small>{{ card.engine }}</small></section>
+<section class="wordnotes"><h2>{{ card.word }} の登録内容</h2>
+<dl><dt>自分で登録した意味</dt><dd>{{ card.meaning or '未入力' }}</dd>
+{% if card.memo %}<dt>備考</dt><dd>{{ card.memo }}</dd>{% endif %}</dl>
+<details><summary>意味・備考を編集</summary>
+<form method="post" action="{{ url_for('edit_word',word_id=card.word_id,card_id=card.card_id) }}">
+{{ fields("current", card) }}<button>変更を保存</button></form></details>
+
+</section>{% endif %}
+<p class="credit">例文 {% if card.source_id < 0 %}Rondomer オリジナル{% else %}{% if g.demo %}Tatoeba #{{ card.source_id }}{% else %}<a href="https://tatoeba.org/en/sentences/show/{{ card.source_id }}" target="_blank" rel="noreferrer">Tatoeba #{{ card.source_id }}</a>{% endif %} · {{ card.owner or '作者名未登録' }} · {{ card.license }}{% endif %}</p>
+{% if card.result %}<div class="recorded"><b>{{ {'correct':'「分かった」と記録しました','wrong':'「間違えた」と記録しました','skip':'採点を見送りました'}[card.result] }}</b>
+{% if card.practice %}<a href="{{ url_for('bookmarks') }}">ブックマークした例文へ</a>{% else %}<form method="post" action="{{ url_for('study',list_id=card.playlist_id) }}"><button>次の問題へ →</button></form>{% endif %}</div>
+{% elif answer %}<div class="actions"><form method="post" action="{{ url_for('grade',card_id=card.card_id) }}"><button name="result" value="correct">✓ 分かった</button> <button name="result" class="secondary" value="wrong">間違えた</button></form>
+<a class="smalllink" href="?side=question">問題に戻る</a></div>
+{% else %}<form method="post" action="{{ url_for('reveal',card_id=card.card_id) }}" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='参考訳を準備中…'"><button>答えを見る →</button></form>{% endif %}
+{% if not card.result %}<form class="skip" method="post" action="{{ url_for('grade',card_id=card.card_id) }}"><button class="textbtn" name="result" value="skip">採点せずに見送る</button></form>{% endif %}
+</article>{% endblock %}

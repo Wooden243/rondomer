@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% from 'word_fields.html' import fields %}
+{% block title %}{{ '単語を登録' if new else '意味・備考を編集' }}{% endblock %}
+{% block content %}
+<a href="{{ back }}" class="back">← 元の画面へ</a>
+<section class="panel editpanel"><h1>{{ '単語を登録' if new else item.word }}</h1>
+<form action="{{ action }}" method="post">{{ fields("editor", item, new) }}
+{% if new and lists %}<fieldset class="destinations"><legend>追加先のリスト（任意・複数可）</legend>
+<div class="checks">{% for p in lists %}<label><input type="checkbox" name="destination" value="{{ p.id }}"{% if p.id in selected_lists %} checked{% endif %}>{{ p.name }}</label>{% endfor %}</div></fieldset>{% endif %}
+<button>{{ '登録する' if new else '変更を保存' }}</button></form></section>
+{% endblock %}

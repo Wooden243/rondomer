@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block title %}ブックマークした例文{% endblock %}
+{% block content %}
+<section class="studycard compact-reader">
+<a class="back vocab-nav" aria-keyshortcuts="Escape" href="{{ url_for('library',list_id=list_id) }}">単語帳へ <kbd>Esc</kbd></a>
+<h1>ブックマークした例文</h1>
+{% for item in items %}<div class="saved-example" id="example-{{ item.id }}">
+<a class="wordlink" lang="en" href="{{ url_for('bookmarks',example=item.id,list_id=list_id) }}">{{ item.sentence }}</a>
+<p><small>保存先の単語　<span lang="en">{{ item.word }}</span></small></p>
+</div>{% else %}<p class="hint">ブックマークした例文はまだありません。</p>{% endfor %}
+</section><script defer src="{{ url_for('static',filename='vocabulary.js') }}"></script>{% endblock %}

@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}単語を追加{% endblock %}
+{% block content %}
+<a class="back" href="{{ back }}">← 元の画面へ</a>
+<section class="panel editpanel"><h1>単語を追加</h1>
+{% if mode != 'existing' %}
+<p><a href="{{ url_for('add_word',list_id=list_id,card_id=card_id,mode='existing') }}">リストから追加 →</a></p>
+<p><a href="{{ url_for('add_word',list_id=list_id,card_id=card_id,mode='new') }}">新規追加 →</a></p>
+{% else %}
+<form method="get" action="{{ url_for('add_word') }}"><input type="hidden" name="mode" value="existing">
+{% if card_id %}<input type="hidden" name="card_id" value="{{ card_id }}">{% elif list_id %}<input type="hidden" name="list_id" value="{{ list_id }}">{% endif %}
+<label for="source">参照するリスト</label><select id="source" name="source"><option value="">すべての単語</option>
+{% for p in lists %}<option value="{{ p.id }}" {% if p.id==source %}selected{% endif %}>{{ p.name }}</option>{% endfor %}</select> <button>表示</button></form>
+{% if options %}<form class="picker" method="post" action="{{ url_for('add_members', list_id=list_id) }}">
+{% if card_id %}<input type="hidden" name="card_id" value="{{ card_id }}">{% endif %}
+{% if not list_id %}<label for="destination">追加先のリスト</label><select id="destination" required name="destination"><option value="">選んでください</option>{% for p in lists %}<option value="{{ p.id }}">{{ p.name }}</option>{% endfor %}</select>{% endif %}
+<fieldset><legend>追加する単語</legend><div class="checks">{% for w in options %}<label><input type="checkbox" name="word_id" value="{{ w.id }}"><span>{{ w.word }} {{ w.meaning }}</span></label>{% endfor %}</div></fieldset>
+<button>選んだ単語を追加</button></form>
+{% else %}<p>このリストから追加できる単語はありません。</p>{% endif %}
+{% endif %}</section>{% endblock %}
